@@ -2,6 +2,10 @@
 
 A collection of high-efficiency Windows Batch scripts designed to automate system maintenance, hardware troubleshooting, and developer workflows.
 
+## Showcase
+
+![The Reset-Microsoft-Peripherals script open in a Windows console](docs/media/showcase-script.webp)
+
 ## 🚀 Key Features
 
 - **Self-elevating scripts**: each script requests Administrator privileges automatically when it needs them.
